@@ -72,7 +72,7 @@ vous trouverez dans ce dépot le livrables.
 	* 2  option sois tu as importé ce dépot github et tu l'à ouvert avec éclipse alors  
 		* tu rajoute cette ligne dans VM arguments:  
 		```
-		--module-path ../../.jdk/javafx-sdk-15.0.1/lib --add-modules=javafx.controls,javafx.fxml  
+		--module-path ../.jdk/javafx-sdk-15.0.1/lib --add-modules=javafx.controls,javafx.fxml  
 		```
 	* sinon  
 		* tu modifie cette ligne de commande
