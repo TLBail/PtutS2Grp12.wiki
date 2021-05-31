@@ -1,0 +1,30 @@
+# Créer un exercice
+
+#### la création d'exercice se fait en 4 étapes:
+
+## étapes 1
+
+on donne le titre et la consigne de l'exercice
+
+## étapes 2 
+
+on choisi les média de l'exercice
+les formats conseillés sont **( MP3, MP4, AIFF, FXM, FLV, HLS, WAV)**
+
+
+## étapes 3
+
+on tape la transcription du media
+
+
+## étapes 4
+
+on choisi entre 2 mode :
+- le mode **Evaluation**   
+     le mode évaluation est limité en temps et en option
+
+
+- le mode **Entrainement**  
+     le mode entrainement ne met pas de limite de temps et propose une multitude d'option
+
+
