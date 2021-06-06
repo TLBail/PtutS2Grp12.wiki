@@ -20,11 +20,19 @@ on tape la transcription du media
 ## étapes 4
 
 on choisi entre 2 mode :
-- le mode **Evaluation**   
+- le mode **Évaluation**   
      le mode évaluation est limité en temps et en option
 
-
 - le mode **Entrainement**  
-     le mode entrainement ne met pas de limite de temps et propose une multitude d'option
+     le mode entrainement ne met pas de limite de temps et propose une multitude d'option  
+     ##### option Supplémentaire du mode **Entrainement** 
+     . le remplacement partiel d’un mot :
+     le remplacement partiel d’un mot se fait en début de mots et seulement pour
+     des mots dont la taille est supérieure ou égale à 4 lettres
+     . aide :
+     lorsque l'aide est activé le texte d'aide est visible par l'étudiant pendant l'exercice
+
+
+
 
 
