@@ -28,7 +28,7 @@ on choisi entre 2 mode :
      ##### option Supplémentaire du mode **Entrainement** 
      . le remplacement partiel d’un mot :
      le remplacement partiel d’un mot se fait en début de mots et seulement pour
-     des mots dont la taille est supérieure ou égale à 4 lettres
+     des mots dont la taille est supérieure ou égale à 4 lettres  
      . aide :
      lorsque l'aide est activé le texte d'aide est visible par l'étudiant pendant l'exercice
 
