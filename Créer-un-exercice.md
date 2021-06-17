@@ -22,9 +22,7 @@ On tape (ou copie-colle) la transcription du media
 On choisit entre 2 mode :
 - le mode **Évaluation**   
      le mode évaluation est limité en temps
-     les seules options possibles sont : 
-     . le choix du caractère d'occultation
-     . l'activation de la sensibilité à la casse
+     Les seules options possibles sont le choix du caractère d'occultation et l'activation de la sensibilité à la casse.
 
 - le mode **Entrainement**  
      le mode entrainement n'a pas de limite de temps et propose une multitude d'options  
