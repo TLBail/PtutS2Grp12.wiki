@@ -19,12 +19,15 @@ On tape (ou copie-colle) la transcription du media
 
 ## étapes 4
 
-on choisi entre 2 mode :
+On choisit entre 2 mode :
 - le mode **Évaluation**   
-     le mode évaluation est limité en temps et en option
+     le mode évaluation est limité en temps
+     les seules options possibles sont : 
+     . le choix du caractère d'occultation
+     . l'activation de la sensibilité à la casse
 
 - le mode **Entrainement**  
-     le mode entrainement ne met pas de limite de temps et propose une multitude d'option  
+     le mode entrainement n'a pas de limite de temps et propose une multitude d'options  
      ##### option Supplémentaire du mode **Entrainement** 
      . le remplacement partiel d’un mot :
      le remplacement partiel d’un mot se fait en début de mots et seulement pour
